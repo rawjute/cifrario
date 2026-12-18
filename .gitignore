@@ -1,0 +1,12 @@
+# Partite salvate dalla versione PHP (contengono le parole segrete)
+cifrario-php/dati/*
+!cifrario-php/dati/.htaccess
+
+# File di sistema ed editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
+*.log

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cifrario</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- Schermata di ingresso -->
+  <section id="join" class="center hidden">
+    <div class="card join-card">
+      <span class="logo"><i></i><i></i><i></i><i></i></span>
+      <h1>CIFRARIO</h1>
+      <p class="muted" style="margin-top:0">Il gioco delle parole segrete a squadre. Inserisci il codice della partita e scegli come farti chiamare.</p>
+      <form id="join-form">
+        <label class="field"><span>Codice partita (5 caratteri)</span>
+          <input type="text" id="join-code" class="code-input" maxlength="5" autocomplete="off" required></label>
+        <label class="field"><span>Il tuo nome</span>
+          <input type="text" id="join-name" maxlength="20" autocomplete="off" required></label>
+        <button class="btn big" type="submit">Entra nella partita</button>
+      </form>
+      <p class="small muted" style="margin-bottom:0">Organizzi tu la partita? Vai al <a href="/master">pannello master</a>.</p>
+    </div>
+  </section>
+
+  <!-- Partita -->
+  <section id="game" class="hidden">
+    <header class="topbar">
+      <div class="brand"><span class="logo"><i></i><i></i><i></i><i></i></span>CIFRARIO</div>
+      <div id="hdr" class="row"></div>
+      <div class="spacer"></div>
+      <button class="btn-top" id="leave">Esci</button>
+    </header>
+    <div class="wrap">
+      <div class="grid-main">
+        <div class="stack">
+          <div id="banner"></div>
+          <div id="todo"></div>
+          <div id="roundbar"></div>
+          <div id="act-a"></div>
+          <div id="act-b"></div>
+          <div id="act-c"></div>
+          <div id="words-card"></div>
+          <div id="boards" class="boards"></div>
+          <div id="history"></div>
+        </div>
+        <aside class="stack">
+          <div class="card"><h3>Segnalini</h3><div id="score"></div></div>
+          <div class="card" id="chat-card">
+            <h3>Chat della tua squadra</h3>
+            <div class="chat-log" id="chat-log"></div>
+            <form class="chat-form" id="chat-form">
+              <input type="text" id="chat-input" maxlength="300" placeholder="Scrivi alla tua squadra…" autocomplete="off">
+              <button class="btn sm" type="submit">Invia</button>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <script src="/common.js"></script>
+  <script src="/player.js"></script>
+</body>
+</html>

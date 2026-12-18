@@ -1,0 +1,31 @@
+<?php
+// Banco di parole predefinito (sostantivi comuni, adatti a tutte le età).
+// Puoi aggiungere o togliere parole liberamente, tra apici e separate da virgole.
+return [
+  'albero', 'ancora', 'anello', 'angelo', 'ape', 'aquila', 'arancia', 'arcobaleno', 'astronauta', 'autobus',
+  'balena', 'ballerina', 'bambola', 'banana', 'bandiera', 'barca', 'batteria', 'biblioteca', 'bicicletta', 'bosco',
+  'bottiglia', 'bussola', 'cactus', 'caffè', 'calcio', 'calendario', 'cammello', 'campana', 'candela', 'cane',
+  'canguro', 'cappello', 'carota', 'carta', 'castello', 'cavallo', 'chiave', 'chiesa', 'chitarra', 'cielo',
+  'cinema', 'cioccolato', 'circo', 'città', 'coccodrillo', 'colla', 'cometa', 'computer', 'conchiglia', 'coniglio',
+  'corona', 'cuore', 'cuscino', 'delfino', 'deserto', 'diamante', 'dinosauro', 'drago', 'elefante', 'elicottero',
+  'faro', 'farfalla', 'fantasma', 'fiume', 'finestra', 'fiore', 'foglia', 'forbici', 'forchetta', 'formaggio',
+  'formica', 'fragola', 'frigorifero', 'fulmine', 'fumo', 'fungo', 'fuoco', 'galassia', 'gallina', 'gatto',
+  'gelato', 'ghiaccio', 'giardino', 'giornale', 'giraffa', 'gufo', 'guanto', 'isola', 'labirinto', 'lampada',
+  'lavagna', 'leone', 'letto', 'libro', 'limone', 'luna', 'lupo', 'macchina', 'mago', 'mappa',
+  'mare', 'maschera', 'medico', 'mela', 'miele', 'missile', 'montagna', 'moneta', 'mostro', 'museo',
+  'musica', 'naso', 'nave', 'neve', 'nido', 'notte', 'nuvola', 'occhiali', 'ombrello', 'ombra',
+  'orologio', 'orso', 'oro', 'ospedale', 'pane', 'panda', 'paracadute', 'parco', 'pappagallo', 'pastore',
+  'pecora', 'penna', 'pesce', 'pianoforte', 'pianeta', 'piramide', 'pirata', 'pizza', 'pinguino', 'pioggia',
+  'polpo', 'pomodoro', 'ponte', 'porta', 'principessa', 'pugile', 'quaderno', 'radio', 'ragno', 're',
+  'regalo', 'rete', 'robot', 'rosa', 'ruota', 'sabbia', 'sale', 'scacchi', 'scala', 'scarpa',
+  'scheletro', 'scienziato', 'scimmia', 'scoiattolo', 'scuola', 'scudo', 'semaforo', 'serpente', 'sirena', 'sole',
+  'sottomarino', 'specchio', 'spada', 'spiaggia', 'spugna', 'squalo', 'stadio', 'stazione', 'stella', 'strada',
+  'tamburo', 'tartaruga', 'tavolo', 'teatro', 'telefono', 'telescopio', 'tempesta', 'tenda', 'terremoto', 'tesoro',
+  'tigre', 'topo', 'torre', 'torta', 'treno', 'tromba', 'uovo', 'uva', 'vaso', 'vampiro',
+  'vento', 'vetro', 'vulcano', 'zaino', 'zebra', 'zucca', 'aereo', 'alieno', 'ambulanza', 'aratro',
+  'bacchetta', 'bianco', 'bolla', 'braccialetto', 'cascata', 'cerotto', 'ciliegia', 'cintura', 'colomba', 'corda',
+  'cuoco', 'dado', 'detective', 'domino', 'ferro', 'fischietto', 'freccia', 'giostra', 'grotta', 'inverno',
+  'lucchetto', 'magnete', 'martello', 'medaglia', 'mulino', 'nastro', 'ninja', 'palla', 'palloncino', 'pentola',
+  'perla', 'piuma', 'poliziotto', 'pozzo', 'razzo', 'sapone', 'sedia', 'sentiero', 'sigillo', 'slitta',
+  'spazzola', 'statua', 'tappeto', 'tazza', 'trappola', 'trofeo', 'valigia', 'vela', 'violino', 'zanzara',
+];

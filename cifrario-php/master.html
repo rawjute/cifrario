@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cifrario · Master</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="login" class="center hidden">
+    <div class="card join-card">
+      <span class="logo"><i></i><i></i><i></i><i></i></span>
+      <h1>CIFRARIO</h1>
+      <p class="muted" style="margin-top:0">Accesso master. La password è scritta nella finestra in cui hai avviato il server.</p>
+      <form id="login-form">
+        <label class="field"><span>Password master</span><input type="password" id="login-pw" required autofocus></label>
+        <button class="btn big" type="submit">Entra</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="app" class="hidden">
+    <header class="topbar">
+      <div class="brand"><span class="logo"><i></i><i></i><i></i><i></i></span>CIFRARIO <span class="pill">master</span></div>
+      <div id="hdr" class="row"></div>
+      <div class="spacer"></div>
+      <label class="switch small" title="Nasconde parole, codici e chat: utile se proietti questo schermo">
+        <input type="checkbox" id="projector"> Modalità proiezione</label>
+      <button class="btn-top" id="logout">Esci</button>
+    </header>
+    <div class="wrap master-layout">
+      <aside class="stack">
+        <div class="card">
+          <button class="btn big" id="create">+ Nuova partita</button>
+          <p class="small muted" style="margin-bottom:0">Squadre, round e parole si regolano nella sala d'attesa.</p>
+        </div>
+        <div class="card">
+          <h3>Partite</h3>
+          <ul class="game-list" id="game-list"></ul>
+        </div>
+      </aside>
+      <main id="panel" class="stack"></main>
+    </div>
+  </section>
+
+  <script src="common.js"></script>
+  <script src="master.js"></script>
+</body>
+</html>
